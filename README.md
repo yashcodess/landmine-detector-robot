@@ -95,3 +95,5 @@ Exploring embedded systems, robotics, and emerging technologies.
 
 This project is developed for **academic and educational purposes only**.  
 It does not detect real landmines and should not be used in real-world hazardous environments.
+
+### Minor Improvements
